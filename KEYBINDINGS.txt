@@ -1,0 +1,255 @@
+================================================================================
+  NEOVIM KEYBINDINGS REFERENCE
+  Leader key = <Space>
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+  GENERAL
+────────────────────────────────────────────────────────────────────────────────
+  MODE  KEY              ACTION
+  n     <Space>w         Save file
+  n     <C-s>            Save file
+  i     <C-s>            Save file (stays in insert mode)
+  n     <C-w>            Close current buffer tab
+  n     <Space>q         Quit Neovim
+  n     <C-a>            Select all
+
+────────────────────────────────────────────────────────────────────────────────
+  FILE TREE
+────────────────────────────────────────────────────────────────────────────────
+  n     <Space>e         Toggle file tree (NvimTree)
+
+────────────────────────────────────────────────────────────────────────────────
+  TERMINAL
+────────────────────────────────────────────────────────────────────────────────
+  n     <C-t>            Toggle terminal
+  t     <C-t>            Toggle terminal (from inside terminal)
+  t     <Esc>            Exit terminal mode to normal mode
+
+────────────────────────────────────────────────────────────────────────────────
+  WINDOW NAVIGATION
+────────────────────────────────────────────────────────────────────────────────
+  n     <C-h>            Move to left window
+  n     <C-j>            Move to bottom window
+  n     <C-k>            Move to top window
+  n     <C-l>            Move to right window
+
+────────────────────────────────────────────────────────────────────────────────
+  COPY / PASTE
+────────────────────────────────────────────────────────────────────────────────
+  n     <Space>y         Copy to system clipboard
+  v     <Space>y         Copy selection to system clipboard
+  n     <Space>p         Paste from system clipboard
+  v     <Space>p         Paste from system clipboard
+  n     <Space>ya        Copy entire file to clipboard
+
+────────────────────────────────────────────────────────────────────────────────
+  SELECTION / INDENTATION
+────────────────────────────────────────────────────────────────────────────────
+  v     <               Indent left (stays in visual mode)
+  v     >               Indent right (stays in visual mode)
+  n     <C-a>           Select all
+
+────────────────────────────────────────────────────────────────────────────────
+  NAVIGATION
+────────────────────────────────────────────────────────────────────────────────
+  n     <Space>gg        Go to specific line (prompt)
+
+────────────────────────────────────────────────────────────────────────────────
+  HARPOON (instant file bookmarks)
+────────────────────────────────────────────────────────────────────────────────
+  n     <Space>ha        Add current file to harpoon
+  n     <Space>hh        Open harpoon quick menu
+  n     <Space>1         Jump to harpoon file 1
+  n     <Space>2         Jump to harpoon file 2
+  n     <Space>3         Jump to harpoon file 3
+  n     <Space>4         Jump to harpoon file 4
+  n     <Space>hp        Jump to previous harpoon file
+  n     <Space>hn        Jump to next harpoon file
+
+────────────────────────────────────────────────────────────────────────────────
+  FLASH (jump anywhere on screen)
+────────────────────────────────────────────────────────────────────────────────
+  n/x/o s               Flash jump (type 2-3 chars to jump anywhere)
+  n/x/o S               Flash treesitter select
+  o     r               Flash remote (operate on remote location)
+  o/x   R               Flash treesitter search
+  c     <C-s>           Toggle flash during search
+
+────────────────────────────────────────────────────────────────────────────────
+  TELESCOPE (fuzzy finder)
+────────────────────────────────────────────────────────────────────────────────
+  n     <Space>sf        Find files
+  n     <Space>sg        Live grep (search text in project)
+  n     <Space>sb        Search open buffers
+  n     <Space>sh        Search help tags
+  n     <Space>sr        Recent files
+  n     <Space>sc        Search commands
+  n     <Space>sk        Search keymaps
+  n     <Space>sd        Search diagnostics
+  n     <Space>ss        LSP document symbols
+  n     <Space>sw        Search word under cursor
+  n     <Space>st        Search TODOs (todo-comments)
+  n     <Space>sT        TODOs in Trouble panel
+  n     <Space>/         Fuzzy find in current buffer
+
+────────────────────────────────────────────────────────────────────────────────
+  SPECTRE (project-wide find & replace)
+────────────────────────────────────────────────────────────────────────────────
+  n     <Space>sr        Open Spectre (find & replace)
+  n     <Space>sw        Replace word under cursor
+  v     <Space>sw        Replace selection
+  n     <Space>srf       Replace in current file only
+
+────────────────────────────────────────────────────────────────────────────────
+  LSP (code intelligence)
+────────────────────────────────────────────────────────────────────────────────
+  n     gd               Go to definition
+  n     gD               Go to declaration
+  n     gr               Show references
+  n     gi               Go to implementation
+  n     K                Hover documentation / peek fold
+  n     <Space>rn        Rename symbol
+  n     <Space>ca        Code action
+  n     <Space>f         Format file (conform.nvim)
+
+────────────────────────────────────────────────────────────────────────────────
+  DIAGNOSTICS (errors & warnings)
+────────────────────────────────────────────────────────────────────────────────
+  n     [d               Previous diagnostic
+  n     ]d               Next diagnostic
+  n     <Space>d         Show diagnostic float
+  n     <Space>dl        Show all diagnostics (Trouble)
+
+────────────────────────────────────────────────────────────────────────────────
+  BUFFERS / TABS
+────────────────────────────────────────────────────────────────────────────────
+  n     <Tab>            Next buffer
+  n     <S-Tab>          Previous buffer
+  n     <Space>x         Close current buffer
+  n     <Space>X         Force close current buffer
+  n     <C-w>            Close current buffer tab
+  n     <Space>bo        Close all other buffers
+  n     <Space>br        Close buffers to the right
+  n     <Space>bl        Close buffers to the left
+  n     <Space><         Move buffer left
+  n     <Space>>         Move buffer right
+  n     <Space>bp        Pick buffer interactively
+  n     <Space>5         Go to buffer 5
+  n     <Space>6         Go to buffer 6
+  n     <Space>7         Go to buffer 7
+  n     <Space>8         Go to buffer 8
+  n     <Space>9         Go to buffer 9
+
+────────────────────────────────────────────────────────────────────────────────
+  GIT (Neogit + Gitsigns)
+────────────────────────────────────────────────────────────────────────────────
+  n     <Space>gg        Open Neogit (full git UI)
+  n     <Space>gc        Git commit
+  n     <Space>gp        Git push
+  n     <Space>gl        Git pull
+  n     <Space>gb        Git branch
+  n     <Space>gd        Open diff view
+  n     <Space>gD        Close diff view
+  n     <Space>gh        File git history
+  n     <Space>gH        Repo git history
+
+  -- Gitsigns (hunk operations) --
+  n     ]h               Next git hunk
+  n     [h               Previous git hunk
+  n     <Space>hs        Stage hunk
+  n     <Space>hr        Reset hunk
+  n     <Space>hp        Preview hunk
+  n     <Space>hb        Toggle git blame (line)
+  n     <Space>hd        Diff current file
+
+────────────────────────────────────────────────────────────────────────────────
+  CODE FOLDING (nvim-ufo)
+────────────────────────────────────────────────────────────────────────────────
+  n     zR               Open all folds
+  n     zM               Close all folds
+  n     zr               Open folds except kinds
+  n     zm               Close folds with level
+  n     K                Peek folded lines (or LSP hover if not folded)
+  n     za               Toggle fold under cursor (built-in)
+  n     zo               Open fold (built-in)
+  n     zc               Close fold (built-in)
+
+────────────────────────────────────────────────────────────────────────────────
+  TODO COMMENTS
+────────────────────────────────────────────────────────────────────────────────
+  n     ]t               Jump to next TODO
+  n     [t               Jump to previous TODO
+  n     <Space>st        Search all TODOs (Telescope)
+  n     <Space>sT        Show TODOs in Trouble
+
+────────────────────────────────────────────────────────────────────────────────
+  COLORIZER
+────────────────────────────────────────────────────────────────────────────────
+  n     <Space>tc        Toggle color highlighting
+
+────────────────────────────────────────────────────────────────────────────────
+  SESSION MANAGEMENT (auto-session)
+────────────────────────────────────────────────────────────────────────────────
+  n     <Space>Ss        Save session
+  n     <Space>Sl        Restore session
+  n     <Space>Sd        Delete session
+  n     <Space>Sf        Browse sessions (Telescope)
+
+────────────────────────────────────────────────────────────────────────────────
+  CODEIUM (AI code completion)
+────────────────────────────────────────────────────────────────────────────────
+  i     <M-l>            Accept AI suggestion (Alt+L)
+  i     <M-]>            Next AI suggestion
+  i     <M-[>            Previous AI suggestion
+  i     <C-]>            Dismiss AI suggestion
+  i     <M-\>            Manually trigger AI completion
+  n     <Space>ct        Toggle Codeium on/off
+
+────────────────────────────────────────────────────────────────────────────────
+  COMPLETION MENU (nvim-cmp)
+────────────────────────────────────────────────────────────────────────────────
+  i     <C-Space>        Open completion menu
+  i     <CR>             Confirm selection
+  i     <Tab>            Next item in menu
+  i     <S-Tab>          Previous item in menu
+
+────────────────────────────────────────────────────────────────────────────────
+  COMMENTING (Comment.nvim)
+────────────────────────────────────────────────────────────────────────────────
+  n     gcc              Toggle line comment
+  v     gc               Toggle comment on selection
+  n     gbc              Toggle block comment
+
+────────────────────────────────────────────────────────────────────────────────
+  SURROUND (nvim-surround)
+────────────────────────────────────────────────────────────────────────────────
+  n     ysiw"            Surround word with "
+  n     ysiw(            Surround word with ()
+  n     cs"'             Change surrounding " to '
+  n     ds(              Delete surrounding ()
+  v     S"               Surround selection with "
+
+────────────────────────────────────────────────────────────────────────────────
+  WHICH-KEY (keymap hints popup)
+────────────────────────────────────────────────────────────────────────────────
+  Press <Space> and wait 300ms → popup shows all available keys
+
+────────────────────────────────────────────────────────────────────────────────
+  USEFUL COMMANDS
+────────────────────────────────────────────────────────────────────────────────
+  :Lazy            Plugin manager UI
+  :Mason           LSP / formatter installer UI
+  :MasonInstall    Install a tool (e.g. :MasonInstall stylua)
+  :Codeium Auth    Authenticate Codeium AI
+  :TSUpdate        Update treesitter parsers
+  :TransparentToggle   Toggle transparent background
+  :TodoTelescope   Browse all TODOs in project
+  :Neogit          Open full git UI
+  :DiffviewOpen    Open git diff view
+  :Spectre         Open project-wide find & replace
+
+================================================================================
+  Open this file in Neovim: :e ~/.config/nvim/KEYBINDINGS.txt
+  Or find it with Telescope: <Space>sf → type KEYBINDINGS
+================================================================================
